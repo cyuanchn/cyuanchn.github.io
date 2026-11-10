@@ -179,7 +179,7 @@ window.PROFILE = {
        "doi": "",
        "arxiv": "https://arxiv.org/abs/2610.41250",
        "pdf": "",
-       "summary": "This work is a continuation of our theoretical study in [3] (arXiv:2410.09340). We analyze a sequential semi-implicit good-vorticity integrator for the two-dimensional inviscid Oldroyd–B system with stress diffusion and establish sharp convergence results in both critical and subcritical Besov spaces."
+       "summary": "This work is a continuation of our theoretical study in [4] (arXiv:2410.09340). We analyze a sequential semi-implicit good-vorticity integrator for the two-dimensional inviscid Oldroyd–B system with stress diffusion and establish sharp convergence results in both critical and subcritical Besov spaces."
       },
       {
         "title": "On Cauchy problems for parabolic equations with rough coefficients",
