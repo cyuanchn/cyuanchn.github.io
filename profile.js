@@ -216,6 +216,13 @@ window.PROFILE = {
     "talks": [
       {
         "date": "October 2026",
+        "title": "Student Association for Science and Technology 1st Conference",
+        "venue": "Fudan University",
+        "role": "Speaker",
+        "url": ""
+      },
+      {
+        "date": "October 2026",
         "title": "PDE Seminar",
         "venue": "CAS (AMSS)",
         "role": "Speaker",
